@@ -4,6 +4,14 @@
 
 SplitExpense helps friends, families, and small teams record shared expenses, understand balances, and settle amounts owed. The product includes group workflows, flexible split methods, offline entry, and reporting tools.
 
+## Product screenshots
+
+![SplitExpense dashboard](../assets/splitexpense/01-dashboard.png)
+
+![SplitExpense add expense](../assets/splitexpense/02-add-expense.png)
+
+![SplitExpense spending insights](../assets/splitexpense/03-spending-insights.png)
+
 ## Product capabilities documented
 
 - Create groups, add members, and record shared expenses.
