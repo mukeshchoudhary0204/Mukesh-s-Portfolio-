@@ -4,6 +4,14 @@
 
 MySQL Studio is a database workspace for exploring schemas, writing SQL, editing rows, and managing local or remote database connections from mobile and browser interfaces.
 
+## Product screenshots
+
+![MySQL Studio home dashboard](../assets/mysql-studio/01-home-dashboard.webp)
+
+![MySQL Studio SQL editor](../assets/mysql-studio/02-sql-editor.webp)
+
+![MySQL Studio AI assistant](../assets/mysql-studio/03-ai-assistant.png)
+
 ## Product capabilities documented
 
 - Multi-tab SQL editor with syntax highlighting, formatting, query execution, and query history.
