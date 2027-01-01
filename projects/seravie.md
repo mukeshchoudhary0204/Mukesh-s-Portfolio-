@@ -4,6 +4,14 @@
 
 Seravie is a mobile wellness companion designed around local-first data and a set of daily tracking and information tools. It combines cycle calendar views, daily wellness summaries, reminders, progress snapshots, provider discovery, and an optional online AI assistant.
 
+## Product screenshots
+
+![Seravie daily dashboard](../assets/seravie/01-daily-dashboard.png)
+
+![Seravie cycle tracker calendar](../assets/seravie/02-cycle-tracker-calendar.png)
+
+![Seravie AI assistant](../assets/seravie/03-ai-assistant.png)
+
 ## Product capabilities documented
 
 - Cycle calendar, phase summaries, and estimated date markers.
